@@ -1,0 +1,12 @@
+services:
+  pairs-trading:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pairs-trading-engine
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TERM=xterm-256color
+    stdin_open: true
+    tty: true
+    restart: "no"
